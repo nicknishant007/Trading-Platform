@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* 🔑 Make sure your app takes full screen */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* ✅ Your gradient text */
+.grad_text {
+  background: linear-gradient(120deg, #5659f3 30%, #0ea7df 50%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ✅ Your gradient background */
+.grad_bg {
+  background: linear-gradient(120deg, #5659f3 30%, #0e85df 90%);
+}
